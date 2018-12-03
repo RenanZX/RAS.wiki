@@ -30,4 +30,4 @@ ras.train();
 ras.test();
 </script>
 ```
-Neste caso são 6 dados no total, ao qual 3 foram para treinar e 3 foram para testar, através do método datasetting você consegue setar estes valores definidos para a classificação, isto foi apenas um exemplo para demonstrar a capacidade da biblioteca, no entanto não é o recomendado, tendo em vista que o próprio construtor do RAS já gera esses dados automaticamente, e aleatoriamente.
+Neste caso são 6 dados no total, ao qual 3 foram para treinar e 3 foram para testar, através do método datasetting você consegue setar estes valores definidos para a classificação, isto foi apenas um exemplo para demonstrar a capacidade desta ferramenta, no entanto não é o recomendado, tendo em vista que o próprio construtor do RAS já gera esses dados automaticamente, e aleatoriamente.
