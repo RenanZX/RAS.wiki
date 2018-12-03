@@ -7,4 +7,4 @@ Por enquanto não tenho uma política de contribuição bem definida, no entanto
 
 <h3>Eu possuo um banco de dados, e gostaria de inserir os meus próprios dados no RAS para ver se melhora a classificação do algoritmo, como faço isso?</h3>
 
-O ras é uma classe composta por vários atributos exclusivos, dentre eles está os correspondentes aos dados para classificação, no entanto é possível sim você inserir os seus próprios dados, desde que respeite o formato utilizado pela biblioteca, você pode verificar como configurar o seu banco de dados <href src='#'>clicando aqui</href>
+O ras é uma classe composta por vários atributos exclusivos, dentre eles está os correspondentes aos dados para classificação, no entanto é possível sim você inserir os seus próprios dados, desde que respeite o formato utilizado pela biblioteca, você pode verificar como configurar o seu banco de dados [clicando aqui](https://github.com/RenanZX/RAS/wiki/Customizando-Banco-de-Dados).
