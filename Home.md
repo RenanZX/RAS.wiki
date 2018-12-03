@@ -1,1 +1,1 @@
-Welcome to the RAS wiki!
+Bem vindo ao RAS wiki!
