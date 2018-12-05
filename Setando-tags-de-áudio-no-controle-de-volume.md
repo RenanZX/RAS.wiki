@@ -13,11 +13,10 @@ var limmax = 45; //intervalo máximo que o ras irá atuar
 var limmin = 10; // intervalo mínimo que o ras irá atuar
 
 var audio = document.getElementById('audio_id');
-var cvol = audio.volume;
 
 var ras = new RAS(volim, limmin, limmax);
 ras.train();
-ras.ControlVolwithstream(cvol,audio);
+ras.ControlVolwithstream(audio);
 
 </script>
 ```
